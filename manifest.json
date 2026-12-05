@@ -1,0 +1,10 @@
+{
+  "name": "Fullscreen Test",
+  "short_name": "Test",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#101827",
+  "theme_color": "#101827"
+}
